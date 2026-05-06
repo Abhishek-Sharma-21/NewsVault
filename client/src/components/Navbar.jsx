@@ -1,3 +1,5 @@
+import { NavLink } from "react-router-dom";
+
 const Navbar = () => {
   return (
     <>
@@ -6,17 +8,19 @@ const Navbar = () => {
           News<span className="text-orange-500">Vault</span>
         </div>
         <div className="flex items-center gap-6 text-gray-700 font-medium">
-          <a href="#" className="hover:text-orange-500 transition">
+          <NavLink to="/" className="hover:text-orange-500 transition">
             Home
-          </a>
-          <a href="#" className="hover:text-orange-500 transition">
+          </NavLink>
+          <NavLink to="/bookmarks" className="hover:text-orange-500 transition">
             BookMarks
-          </a>
+          </NavLink>
         </div>
         <div>
-          <button className="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600 transition">
-            Login
-          </button>
+          <NavLink to={"/login"}>
+            <button className="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600 transition">
+              Login
+            </button>
+          </NavLink>
         </div>
       </div>
     </>
