@@ -1,0 +1,25 @@
+const Navbar = () => {
+  return (
+    <>
+      <div className="flex justify-between items-center px-8 py-4  border-b border-gray-200">
+        <div className="text-2xl font-bold">
+          News<span className="text-orange-500">Vault</span>
+        </div>
+        <div className="flex items-center gap-6 text-gray-700 font-medium">
+          <a href="#" className="hover:text-orange-500 transition">
+            Home
+          </a>
+          <a href="#" className="hover:text-orange-500 transition">
+            BookMarks
+          </a>
+        </div>
+        <div>
+          <button className="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600 transition">
+            Login
+          </button>
+        </div>
+      </div>
+    </>
+  );
+};
+export default Navbar;
