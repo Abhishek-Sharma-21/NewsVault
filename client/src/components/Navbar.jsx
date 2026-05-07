@@ -7,11 +7,14 @@ const Navbar = () => {
         <div className="text-2xl font-bold">
           News<span className="text-orange-500">Vault</span>
         </div>
-        <div className="flex items-center gap-6 text-gray-700 font-medium">
-          <NavLink to="/" className="hover:text-orange-500 transition">
+        <div className="hidden md:flex items-center gap-6  text-gray-700 font-medium">
+          <NavLink to="/" className="hover:text-orange-500  transition">
             Home
           </NavLink>
-          <NavLink to="/bookmarks" className="hover:text-orange-500 transition">
+          <NavLink
+            to="/bookmarks"
+            className="hover:text-orange-500  transition"
+          >
             BookMarks
           </NavLink>
         </div>
@@ -22,6 +25,15 @@ const Navbar = () => {
             </button>
           </NavLink>
         </div>
+      </div>
+      <div className="flex md:hidden items-center justify-center gap-6 py-4 text-gray-700 font-medium border-b border-gray-200">
+        <NavLink to="/" className="hover:text-orange-500 transition">
+          Home
+        </NavLink>
+
+        <NavLink to="/bookmarks" className="hover:text-orange-500 transition">
+          BookMarks
+        </NavLink>
       </div>
     </>
   );
